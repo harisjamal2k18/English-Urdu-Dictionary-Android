@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.82"
+        android:scaleY="0.82">
+
+        <!-- Warm gold bookmark ribbon -->
+        <path
+            android:fillColor="#FFE0B354"
+            android:pathData="M60,24h8v22l-4,-4l-4,4z" />
+
+        <!-- Book outer cover (gold) -->
+        <path
+            android:fillColor="#FFE0B354"
+            android:pathData="M24,35h60a3,3 0 0,1 3,3v38a3,3 0 0,1 -3,3h-60a3,3 0 0,1 -3,-3v-38a3,3 0 0,1 3,-3z" />
+
+        <!-- Left ivory page -->
+        <path
+            android:fillColor="#FFFCFAF4"
+            android:pathData="M24,33l29,4v38l-29,-3z" />
+
+        <!-- Right ivory page -->
+        <path
+            android:fillColor="#FFE8E2D4"
+            android:pathData="M55,37l29,-4v39l-29,3z" />
+
+        <!-- Center spine -->
+        <path
+            android:strokeColor="#FF084431"
+            android:strokeWidth="1.6"
+            android:strokeLineCap="round"
+            android:pathData="M54,37v38" />
+
+        <!-- English 'A' on left page -->
+        <path
+            android:strokeColor="#FF084431"
+            android:strokeWidth="2.4"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M33,61 L38.5,44 L44,61 M35,55.5 L42,55.5" />
+
+        <!-- Subtle line under 'A' -->
+        <path
+            android:strokeColor="#FF8CA59A"
+            android:strokeWidth="1.5"
+            android:strokeLineCap="round"
+            android:pathData="M29.5,67h17" />
+
+        <!-- Urdu calligraphic motif on right page -->
+        <path
+            android:strokeColor="#FF084431"
+            android:strokeWidth="2.4"
+            android:strokeLineCap="round"
+            android:pathData="M76,44v15" />
+        <path
+            android:strokeColor="#FF084431"
+            android:strokeWidth="2.4"
+            android:strokeLineCap="round"
+            android:pathData="M61,54 C61,60 71,60 71,54" />
+        <path
+            android:fillColor="#FFE0B354"
+            android:pathData="M66,47 m-1.8,0 a1.8,1.8 0 1,0 3.6,0 a1.8,1.8 0 1,0 -3.6,0" />
+
+        <!-- Subtle line under Urdu motif -->
+        <path
+            android:strokeColor="#FF8CA59A"
+            android:strokeWidth="1.5"
+            android:strokeLineCap="round"
+            android:pathData="M61,67h16" />
+    </group>
+</vector>

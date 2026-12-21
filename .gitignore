@@ -1,0 +1,17 @@
+# Gradle & build outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+
+# Local IDE & environment files
+local.properties
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+.venv/
+
+# Temporary seed generation batch files
+files/

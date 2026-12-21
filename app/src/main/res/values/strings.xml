@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Urdu Dictionary</string>
+    <string name="nav_lookup">Lookup</string>
+    <string name="nav_history">History</string>
+    <string name="nav_bookmarks">Bookmarks</string>
+    <string name="nav_settings">Settings</string>
+    <string name="search_hint">Search English or Urdu word…</string>
+    <string name="voice_search_prompt">Speak an English word to look up</string>
+    <string name="voice_search_unavailable">Speech recognition is not available on this device.</string>
+    <string name="tts_unavailable">Text-to-speech is not available for this language on your device.</string>
+    <string name="copied_to_clipboard">Copied \"%1$s\" to clipboard</string>
+    <string name="created_by">Created by: Haris Jamal</string>
+</resources>
